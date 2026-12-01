@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - "pdfs/*.pdf"
   output-dir: .
 
 website:
@@ -16,7 +18,7 @@ website:
       - text: "Book project"
         href: book.qmd
   page-footer:
-    center: "© 2025 Cole Harvey"
+    center: "© 2026 Cole Harvey"
 format:
   html:
     theme: sandstone
